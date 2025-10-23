@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Comic+Relief:wght@400;700&display=swap');
+h2 {
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+  font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+  font-size: xxx-large;
+  text-align: center;
+
+}
+
+body{
+  background-color:bisque
+}
+.row1,.row2,.row3{
+  display:flex;
+  align-items:center;
+}
+
+
+.text-box{
+  border-style:solid;
+  border-radius:5px;
+  background-color:navajowhite;
+  border-width: 2px;
+  padding: 10px;
+}
+
+
+
